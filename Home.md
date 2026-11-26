@@ -1,37 +1,62 @@
-# INTA Computer Services
+![INTA technician field guide](https://github.com/Herbertofury/INTA/raw/main/docs/assets/inta-banner.svg)
 
-## Every fix starts here.
+# Every fix starts here.
 
-The shared field guide for diagnosing, repairing, recovering, and maintaining computers. Start with the job, choose the right tool, follow a repeatable procedure, and verify the result before handoff.
+### The shared technician home for INTA Computer Services.
 
-**[Repository & tools](https://github.com/Herbertofury/INTA)** · **[Rescue releases](https://github.com/Herbertofury/INTA/releases)** · **[Existing rescue catalog](https://github.com/Herbertofury/INTA/blob/main/docs/tools.md)**
+**[Open the interactive hub →](https://herbertofury.github.io/INTA/)** · [Choose a playbook](Playbooks) · [Browse tools](Tool-Directory) · [Rescue & USB media](Rescue-Media)
 
-### The technician workflow
+**111 curated tools** · **22 complete job guides** · **10 tool disciplines**
 
-| Stage | What to capture | What good looks like |
-| --- | --- | --- |
-| Understand | Symptoms, scope, last known good state, recent changes | A reproducible problem and agreed outcome |
-| Protect | Backup status, drive health, encryption recovery access | Data protected before a repair changes it |
-| Diagnose | Logs, resource use, hardware health, network path | Evidence points to a specific cause |
-| Repair | One scoped change with a rollback path | The original symptom is gone |
-| Verify | Repeat the original task, restart when appropriate, check protection and backup | The fix survives a real user workflow |
-| Handoff | Work completed, remaining risks, recovery location, next action | Another technician can continue without rediscovery |
+> **Start with the job.** Find the symptom below, open its playbook, choose the recommended tools, and tick through the workflow. The interactive hub remembers checklist progress and your saved tools in your browser.
 
-### Pick the right environment
+## What are you working on?
 
-- **Running Windows:** use Windows-native diagnostics, remote support, endpoint protection, and application repair tools.
-- **Windows Recovery Environment:** use the official Windows recovery environment for Windows startup and component repair.
-- **INTA Rescue:** boot the separate Linux desktop for offline inspection, hardware diagnostics, disk imaging, and file recovery.
-- **A known-clean workstation:** prepare media, inspect suspicious files, and obtain current official tools.
+| Job | Start here |
+| --- | --- |
+| [Start here: triage any computer problem](Job-intake-triage) | Turn a vague symptom into a clear next action, a protected data set, and a useful service record. |
+| [Remove malware and browser hijackers](Job-malware-removal) | A measured cleanup workflow for a single Windows endpoint, with a separate path for a wider compromise. |
+| [Contain ransomware or a wider compromise](Job-ransomware-response) | Stop spread, preserve useful evidence, and restore services through a clean recovery path. |
+| [Diagnose a slow, freezing, or hitching PC](Job-slow-pc) | Find the actual bottleneck and prove the improvement with the same workload. |
+| [Repair Windows component or system-file corruption](Job-windows-repair) | Use Windows servicing tools in a sensible order and validate the specific broken feature. |
+| [Fix a failing Windows update](Job-windows-update) | Diagnose the update code, servicing state, and available space before broad reset scripts. |
+| [Recover a Windows PC that will not boot](Job-boot-recovery) | Separate firmware, storage, encryption, and Windows startup faults before changing the boot configuration. |
+| [Rescue data from a failing or unreadable drive](Job-failing-drive) | Preserve the source, create a recoverable image, and perform recovery on a copy. |
+| [Clone a healthy system or migrate to a new SSD](Job-disk-migration) | Move a working system with clear source/destination control and a rollback copy. |
+| [Prove a backup can actually restore](Job-backup-restore) | Validate recovery credentials, data integrity, application usability, and recovery time. |
+| [Fix internet, DNS, or local-network problems](Job-network-dns) | Locate the failing layer before resetting adapters or changing the whole network. |
+| [Bring an office back after a power outage](Job-outage-recovery) | Restore dependencies in order and verify services before releasing the office back to work. |
+| [Start and finish a clean remote-support session](Job-remote-support) | Choose the right attended or managed tool and leave a clear, auditable handoff. |
+| [Repair a workstation’s domain trust relationship](Job-ad-trust) | Check connectivity, time, and computer identity before repairing a member computer’s secure channel. |
+| [Fix Outlook or email send/receive problems](Job-outlook-email) | Separate service, authentication, mailbox, network, and local-client faults. |
+| [Restore printing without breaking other queues](Job-printer-repair) | Isolate printer hardware, network reachability, queue state, driver, and application behavior. |
+| [Diagnose crashes, blue screens, and overheating](Job-hardware-bsod) | Correlate crash evidence with memory, storage, temperature, power, and driver changes. |
+| [Set up a dependable new workstation](Job-new-pc) | Build a usable, recoverable workstation around the employee’s actual job. |
+| [Close a repair with a clear client handoff](Job-client-handoff) | Turn completed technical work into proof the customer can use, with clean access and an actionable service record. |
+| [Build and refresh a technician rescue USB](Job-boot-usb) | Keep verified recovery images, Windows repair media, and the INTA knowledge hub ready for offline use. |
+| [Use AI as a careful troubleshooting copilot](Job-ai-triage) | Use AI to organize evidence, compare hypotheses, and explain findings while the technician controls execution. |
+| [Run a useful workstation maintenance visit](Job-preventive-maintenance) | Check security, updates, hardware, backups, and usability without unnecessary cleanup rituals. |
 
-### Keep the kit current
+## Your bench, organized
 
-Download from the original publisher. Check the operating system and architecture, the publisher signature or published checksum, and whether the tool is appropriate for the job. A freshly downloaded boot image can contain older bundled utilities; consult its package manifest. Review a new release before adopting it across client systems.
+| Section | What you get |
+| --- | --- |
+| [Tool directory](Tool-Directory) | Official downloads, when to choose each tool, platforms, pricing and selection notes. |
+| [Start here](Start-Here) | The triage workflow, toolkit tiers and a clear path for a new technician. |
+| [Rescue media](Rescue-Media) | INTA Rescue, Windows recovery, Rufus and Ventoy, with environment boundaries. |
+| [Keeping the hub current](Maintaining-the-Hub) | On-demand checks, source review, testing and publication. |
+| [Intake and handoff template](Technician-Handoff) | A reusable service record without publishing customer data. |
 
-### Public knowledge, private service records
+## The INTA way
 
-This public wiki contains general procedures and tool guidance. Keep passwords, recovery keys, customer identities, unattended-access details, and case evidence in the approved private service record.
+**Understand → protect → diagnose → repair → verify → hand off.**
+
+Use evidence to choose one scoped change at a time. For a failing drive, preserve data before repair attempts. For a compromised system, contain first and decide whether to rebuild. A quiet scan alone does not prove a machine is clean.
+
+## Take it offline
+
+Download the complete source from [Code](https://github.com/Herbertofury/INTA) and open `site/index.html`. Search, filters, favorites and checklists work without a connection. Official downloads and external references need internet access. Keep the HTML on your technician drive beside your rescue images.
 
 ---
 
-Maintained by **INTA Computer Services**. Source content lives in the INTA repository so the field guide and offline hub can evolve together.
+Editorial review: **2026-11-26**. Review date describes the guidance, not the installed version of a downloaded tool. [Contribute an improvement](https://github.com/Herbertofury/INTA/issues/new/choose).
