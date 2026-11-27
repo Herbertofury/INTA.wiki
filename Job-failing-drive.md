@@ -179,13 +179,17 @@ Work in order, record the result of each step, and change route when the evidenc
 
 - [ ] In the <a href="https://www.kernel.org/" title="Open Linux official download or service page" aria-label="Open Linux official download or service page" data-inta-brand="app-linux"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/eda717b4f81bf8bcb609.png" alt="Linux official page" width="18" height="18" valign="middle" /></a> [Linux](https://www.kernel.org/) rescue session, record source and destination model, serial, capacity, interface, and mount state. Use a known-good cable and stable power when appropriate. Disable automount and keep the source unmounted or read-only; do not initialize, format, or run filesystem repair on it.
 
-**Command for the environment described above:**
+**<a href="https://www.kernel.org/" title="Open Linux official download or service page" aria-label="Open Linux official download or service page" data-inta-brand="app-linux"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/eda717b4f81bf8bcb609.png" alt="Linux official page" width="18" height="18" valign="middle" /></a> [Linux](https://www.kernel.org/) shell (<a href="https://github.com/Herbertofury/INTA/releases" title="Open INTA Rescue official download or service page" aria-label="Open INTA Rescue official download or service page" data-inta-brand="app-inta-rescue"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/70ad9f0981b05341142b.png" alt="INTA Rescue official page" width="18" height="18" valign="middle" /></a> [INTA Rescue](https://github.com/Herbertofury/INTA/blob/main/docs/rescue.md)) · List block devices, model, serial, size and mount points so the source and destination can be identified before imaging.:**
 
 ```text
 lsblk -o NAME,SIZE,MODEL,SERIAL,TYPE,MOUNTPOINTS
 ```
 
-**Command legend:** <a href="https://man7.org/" title="Open man7.org official download or service page" aria-label="Open man7.org official download or service page" data-inta-brand="site-man7-org"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/94a8c8b3995c60ad45d3.png" alt="man7.org official page" width="18" height="18" valign="middle" /></a> [lsblk command manual](https://man7.org/linux/man-pages/man8/lsblk.8.html) · [Return to the step context](#step-02).
+> **Before running:** Read-only inventory. Do not run filesystem repair, SMART self-tests or write operations against a failing source before the recovery plan is approved.
+
+**Official command reference:** <a href="https://www.kernel.org/" title="Open Linux official download or service page" aria-label="Open Linux official download or service page" data-inta-brand="app-linux"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/eda717b4f81bf8bcb609.png" alt="Linux official page" width="18" height="18" valign="middle" /></a> [Linux lsblk manual](https://man7.org/linux/man-pages/man8/lsblk.8.html)
+
+**Command legend:** <a href="https://www.kernel.org/" title="Open Linux official download or service page" aria-label="Open Linux official download or service page" data-inta-brand="app-linux"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/eda717b4f81bf8bcb609.png" alt="Linux official page" width="18" height="18" valign="middle" /></a> [Linux lsblk manual](https://man7.org/linux/man-pages/man8/lsblk.8.html) · [Return to the step context](#step-02).
 
 <a id="step-03"></a>
 
