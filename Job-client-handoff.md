@@ -131,6 +131,22 @@ Select a tool for the next diagnostic or repair step. Check its platform, access
 
 Work in order, record the result of each step, and change route when the evidence calls for it.
 
+### Technician closeout checklist
+
+[Open the interactive Checklist tab](https://herbertofury.github.io/INTA/#checklist) to mark off steps, open official tools and installers, and print or export your progress.
+
+1. Protect data and record the baseline. [Backup and restore](https://github.com/Herbertofury/INTA/wiki/Job-backup-restore) · [Failing-drive triage](https://github.com/Herbertofury/INTA/wiki/Job-failing-drive)
+2. Contain and remove malware. [Malware playbook](https://github.com/Herbertofury/INTA/wiki/Job-malware-removal)
+3. Update Windows and approved apps. [Windows Update playbook](https://github.com/Herbertofury/INTA/wiki/Job-windows-update) · [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
+4. Review drivers and BIOS/UEFI. [Official driver guidance](https://support.microsoft.com/en-us/windows/hardware/drivers/update-drivers-through-device-manager-in-windows) · [BitLocker and firmware](https://learn.microsoft.com/en-us/troubleshoot/windows-client/windows-security/suspend-bitlocker-protection-non-Microsoft-updates)
+5. Optimize and verify a measurable gain. [Performance playbook](https://github.com/Herbertofury/INTA/wiki/Job-slow-pc) · [MangoDisk](https://mangodisk.app/)
+6. Restart and retest the original problem. [Windows recovery options](https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows)
+7. Remove job tools and temporary access while keeping the repairs and chosen antivirus. [Remote support playbook](https://github.com/Herbertofury/INTA/wiki/Job-remote-support)
+8. Record billable hours and prepare an editable invoice draft. [Kimai](https://www.kimai.org/) · [LibreOffice](https://www.libreoffice.org/download/)
+9. Hand back the PC and record anything deferred. [Technician handoff template](https://github.com/Herbertofury/INTA/wiki/Technician-Handoff)
+
+### Detailed handoff procedure
+
 <a id="step-01"></a>
 
 ### 01 · Retest the original job with the user
