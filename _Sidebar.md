@@ -2,7 +2,7 @@
 
 ## <a href="https://herbertofury.github.io/INTA/" title="Open INTA official download or service page" aria-label="Open INTA official download or service page" data-inta-brand="app-inta"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/70ad9f0981b05341142b.png" alt="INTA official page" width="18" height="18" valign="middle" /></a> [INTA](https://herbertofury.github.io/INTA/) knowledge base
 
-**[🏠 Home](Home)** · **[🧰 Open hub](https://herbertofury.github.io/INTA/)** · **[🗺️ Service map](Service-Map)**
+**[🏠 Home](Home)** · **[🧰 Open hub](https://herbertofury.github.io/INTA/)** · **[🗺️ Service map](Service-Map)** · **[⚡ Quick commands](Quick-Commands)**
 
 <a id="playbook-groups"></a>
 
