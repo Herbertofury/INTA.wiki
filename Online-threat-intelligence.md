@@ -196,7 +196,7 @@ Checks IP and domain reputation with <a href="https://talosintelligence.com/repu
 
 **Read the result:** A provider-specific assessment to compare with the actual alert and other evidence.
 
-**Access:** Public intelligence search; Cisco commercial security products are separate. Public search page; Cisco sign-in for account-specific actions.
+**Access:** Public intelligence search; <a href="https://sec.cloudapps.cisco.com/security/center/publicationListing.x" title="Open Cisco Security Advisories official download or service page" aria-label="Open Cisco Security Advisories official download or service page" data-inta-brand="site-sec-cloudapps-cisco-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/a724efd86d40cb8e3bb6.png" alt="Cisco Security Advisories official page" width="18" height="18" valign="middle" /></a> [Cisco](https://sec.cloudapps.cisco.com/security/center/publicationListing.x) commercial security products are separate. Public search page; <a href="https://sec.cloudapps.cisco.com/security/center/publicationListing.x" title="Open Cisco Security Advisories official download or service page" aria-label="Open Cisco Security Advisories official download or service page" data-inta-brand="site-sec-cloudapps-cisco-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/a724efd86d40cb8e3bb6.png" alt="Cisco Security Advisories official page" width="18" height="18" valign="middle" /></a> [Cisco](https://sec.cloudapps.cisco.com/security/center/publicationListing.x) sign-in for account-specific actions.
 
 **Submission behavior:** Remote lookup; reputation correction requests use a separate support workflow.
 
