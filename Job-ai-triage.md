@@ -54,7 +54,7 @@ Choose by the task shown in the first column. Each option includes its acquisiti
 
 | Open the exact resource | What to do there |
 | --- | --- |
-| **<a href="https://nvlpubs.nist.gov/" title="Open nvlpubs.nist.gov official download or service page" aria-label="Open nvlpubs.nist.gov official download or service page" data-inta-brand="site-nvlpubs-nist-gov"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/17d61c326e7926dbccac.png" alt="nvlpubs.nist.gov official page" width="18" height="18" valign="middle" /></a> [NIST generative-AI profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)** | Check generated claims, sources and proposed actions against evidence. |
+| **<a href="https://www.nist.gov/cyberframework" title="Open NIST Cybersecurity Framework official download or service page" aria-label="Open NIST Cybersecurity Framework official download or service page" data-inta-brand="site-www-nist-gov"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/17d61c326e7926dbccac.png" alt="NIST Cybersecurity Framework official page" width="18" height="18" valign="middle" /></a> [NIST generative-AI profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)** | Check generated claims, sources and proposed actions against evidence. |
 
 <a id="quick-answer"></a>
 
@@ -162,6 +162,18 @@ Work in order, record the result of each step, and change route when the evidenc
 ### 01 · Prepare a minimal case summary
 
 - [ ] Include OS/build, hardware class, exact error, time, reproduction steps, recent changes, and diagnostics already tried. Replace customer names, usernames, tenant IDs, internal addresses, file content, credentials, and recovery keys with neutral labels. Keep the original evidence private.
+
+**<a href="https://github.com/PowerShell/PowerShell/releases/latest" title="Open PowerShell official download or service page" aria-label="Open PowerShell official download or service page" data-inta-brand="powershell"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="PowerShell official page" width="18" height="18" valign="middle" /></a> [PowerShell](https://learn.microsoft.com/en-us/powershell/) · Capture OS version, build, architecture and system type for a troubleshooting prompt without dumping usernames, credentials or customer files.:**
+
+```text
+Get-ComputerInfo | Select-Object WindowsProductName,WindowsVersion,OsBuildNumber,OsArchitecture,CsSystemType
+```
+
+> **Before running:** Read-only. Review and sanitize output before sharing it with any external AI service; never include secrets, recovery keys, personal files or raw customer evidence.
+
+**Official command reference:** <a href="https://www.microsoft.com/" title="Open microsoft.com official download or service page" aria-label="Open microsoft.com official download or service page" data-inta-brand="site-www-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="microsoft.com official page" width="18" height="18" valign="middle" /></a> [Microsoft Get-ComputerInfo documentation](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-computerinfo)
+
+**Command legend:** <a href="https://www.microsoft.com/" title="Open microsoft.com official download or service page" aria-label="Open microsoft.com official download or service page" data-inta-brand="site-www-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="microsoft.com official page" width="18" height="18" valign="middle" /></a> [Microsoft Get-ComputerInfo documentation](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-computerinfo) · [Return to the step context](#step-01).
 
 <a id="step-02"></a>
 
@@ -304,7 +316,7 @@ Choose the case that matches the evidence. Each case gives a first action, a sho
 ## Official sources
 
 - <a href="https://github.com/Herbertofury/INTA/releases" title="Open INTA Rescue official download or service page" aria-label="Open INTA Rescue official download or service page" data-inta-brand="app-inta-rescue"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/70ad9f0981b05341142b.png" alt="INTA Rescue official page" width="18" height="18" valign="middle" /></a> [INTA Rescue source and build workflow](https://github.com/Herbertofury/INTA)
-- <a href="https://nvlpubs.nist.gov/" title="Open nvlpubs.nist.gov official download or service page" aria-label="Open nvlpubs.nist.gov official download or service page" data-inta-brand="site-nvlpubs-nist-gov"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/17d61c326e7926dbccac.png" alt="nvlpubs.nist.gov official page" width="18" height="18" valign="middle" /></a> [NIST: Generative AI Profile, AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
+- <a href="https://www.nist.gov/cyberframework" title="Open NIST Cybersecurity Framework official download or service page" aria-label="Open NIST Cybersecurity Framework official download or service page" data-inta-brand="site-www-nist-gov"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/17d61c326e7926dbccac.png" alt="NIST Cybersecurity Framework official page" width="18" height="18" valign="middle" /></a> [NIST: Generative AI Profile, AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf)
 
 Reviewed **2026-11-26**. Timing is a planning range. A successful command is evidence about that operation; acceptance belongs to the user’s original task.
 
