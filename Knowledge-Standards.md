@@ -119,6 +119,11 @@ Use [the contribution template](https://github.com/Herbertofury/INTA/wiki/Templa
 
 **➜ Continue:** [Decision Desk](https://github.com/Herbertofury/INTA/wiki/Decision-Desk) · [Contribution Guide](https://github.com/Herbertofury/INTA/wiki/Contribute) · [Templates](https://github.com/Herbertofury/INTA/wiki/Templates)
 
+
+## ⚡ 10. Copy-ready commands are part of every job
+
+Every playbook must include at least one practical command in the step where it belongs. Identify the shell, privilege, purpose, safety boundary and official reference. Give technicians a copy action, never automatic execution. Prefer read-only discovery first; present a repair only when the evidence, prerequisites and rollback path support it. Pair state-changing commands with a verification step and explicit stop conditions. Follow the [Quick Command Standards](https://github.com/Herbertofury/INTA/blob/main/docs/quick-commands.md).
+
 ---
 
 Editorial review: **2026-11-26** · [Review standard](https://github.com/Herbertofury/INTA/wiki/Knowledge-Standards) · [Suggest a correction](https://github.com/Herbertofury/INTA/issues/new/choose)
