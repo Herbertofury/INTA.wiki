@@ -50,7 +50,7 @@ This record keeps the problem, protected data, exact change and evidence of repa
 - [ ] A usable recovery or rollback route exists for the planned change.
 - [ ] Required service-owner coordination is recorded.
 
-Useful methods: [Source and destination verification](https://github.com/Herbertofury/INTA/wiki/Job-disk-migration), [restore verification](https://github.com/Herbertofury/INTA/wiki/Job-backup-restore), [BitLocker recovery readiness](https://github.com/Herbertofury/INTA/wiki/Job-boot-recovery), and [rollback rehearsal](https://github.com/Herbertofury/INTA/wiki/Job-new-pc).
+Useful methods: [Source and destination verification](https://github.com/Herbertofury/INTA/wiki/Job-disk-migration), [restore verification](https://github.com/Herbertofury/INTA/wiki/Job-backup-restore), <a href="https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/" title="Open BitLocker official download or service page" aria-label="Open BitLocker official download or service page" data-inta-brand="app-bitlocker"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [BitLocker recovery readiness](https://github.com/Herbertofury/INTA/wiki/Job-boot-recovery), and [rollback rehearsal](https://github.com/Herbertofury/INTA/wiki/Job-new-pc).
 
 ## 🔎 3 · Keep facts separate from the hypothesis
 
