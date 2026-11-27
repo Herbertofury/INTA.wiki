@@ -2721,7 +2721,7 @@ Remote browser performance tests with waterfalls, filmstrips, video and configur
 | **Choose it for** | Identify slow requests and rendering delays under repeatable browser and network conditions. |
 | **Where it runs** | Web browser |
 | **How you use it** | web |
-| **Access / pricing** | Free Starter account advertises 150 monthly test runs; paid professional features |
+| **Access / pricing** | Free public test without an account; free Starter accounts advertise 150 monthly test runs. Paid professional features are separate. |
 | **Selection role** | Specialist |
 
 > **Before using it:** Remote browsers visit the supplied URL. Private and bulk testing are advertised as professional features.
