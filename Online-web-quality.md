@@ -20,13 +20,13 @@ Remote browser performance tests with waterfalls, filmstrips, video and configur
 
 **Read the result:** Detailed load diagnostics; test runs count against quota. Verify current retention in-account because official copy conflicts.
 
-**Access:** Free Starter account advertises 150 monthly test runs; paid professional features Account needed for the advertised Starter plan
+**Access:** Free public test without an account; free Starter accounts advertise 150 monthly test runs. Paid professional features are separate. A public test is available without an account; sign in for the advertised Starter quota and test history.
 
 **Submission behavior:** Remote browsers visit the supplied URL. Private and bulk testing are advertised as professional features.
 
 **Official evidence:**
 
-- <a href="https://www.webpagetest.org/" title="Open WebPageTest official download or service page" aria-label="Open WebPageTest official download or service page" data-inta-brand="webpagetest"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/3d745aaa34fef896e5a2.png" alt="WebPageTest official page" width="18" height="18" valign="middle" /></a> [WebPageTest current product page](https://www.logicmonitor.com/webpagetest): Advertises free Starter, 150 monthly runs, 30 locations and paid private/bulk tests. Retention copy inconsistently says 60 and 6 days, so no retention value is asserted.
+- <a href="https://www.webpagetest.org/" title="Open WebPageTest official download or service page" aria-label="Open WebPageTest official download or service page" data-inta-brand="webpagetest"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/3d745aaa34fef896e5a2.png" alt="WebPageTest official page" width="18" height="18" valign="middle" /></a> [WebPageTest current product page](https://www.logicmonitor.com/webpagetest): Offers a free public test without an account, plus free Starter accounts with 150 monthly runs, 30 locations and paid private/bulk tests. Retention copy inconsistently says 60 and 6 days, so no retention value is asserted.
 - <a href="https://www.webpagetest.org/" title="Open WebPageTest official download or service page" aria-label="Open WebPageTest official download or service page" data-inta-brand="webpagetest"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/3d745aaa34fef896e5a2.png" alt="WebPageTest official page" width="18" height="18" valign="middle" /></a> [WebPageTest FAQ source](https://github.com/catchpoint/WebPageTest.docs/blob/main/src/webpagetest-faqs.md): Official project explains test-run counting and Starter versus paid features; some plan details lag the current product page.
 
 Reviewed 2026-11-26. [Back to all online tools](Online-Tools).
