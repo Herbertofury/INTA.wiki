@@ -210,7 +210,7 @@ UEFI memory testing with free and professional editions.
 | **Access / pricing** | Free and paid Pro / site editions |
 | **Selection role** | Core |
 
-> **Before using it:** Choose a supported CPU/firmware platform and edition. It does not boot Apple Silicon Macs.
+> **Before using it:** Choose a supported CPU/firmware platform and edition. It does not boot <a href="https://www.apple.com/" title="Open apple.com official download or service page" aria-label="Open apple.com official download or service page" data-inta-brand="site-www-apple-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/c5a768356b120989e4c1.png" alt="apple.com official page" width="18" height="18" valign="middle" /></a> [Apple](https://www.apple.com/) Silicon Macs.
 
 <details>
 <summary>Source, review date, and selection history</summary>
