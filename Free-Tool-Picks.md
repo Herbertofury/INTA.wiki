@@ -417,4 +417,299 @@ Choose an existing or separate destination with enough capacity. Keep credential
 
 1. Download the correct image and check its published checksum or signature where supplied.
 2. In <a href="https://rufus.ie/#download" title="Open Rufus official download or service page" aria-label="Open Rufus official download or service page" data-inta-brand="rufus"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/45e3e333ec681715ba99.png" alt="Rufus official page" width="18" height="18" valign="middle" /></a> [Rufus](https://rufus.ie/), confirm the USB model and capacity, select the ISO and choose the target’s firmware-compatible options.
-3. Write the USB, c[Truncated]
+3. Write the USB, check the log and test that it boots before taking it to the client.
+
+Write a trusted operating-system or rescue image to a USB drive with explicit target and boot-mode choices.
+
+**Free use:** Free GPL-3.0-or-later software for personal and business use; the selected image has its own license.
+
+**Boundary:** Writing erases the selected USB; verify its identity and use a trusted image that matches the target firmware.
+
+Read the tool’s log and test the finished media on a suitable machine. A completed write does not prove the client firmware will boot it.
+
+**Evidence:** The official project documents BIOS/UEFI media creation, image checksums and portable operation. <a href="https://github.com/" title="Open GitHub official download or service page" aria-label="Open GitHub official download or service page" data-inta-brand="app-github"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/99f4edb33272b70febb8.png" alt="GitHub official page" width="18" height="18" valign="middle" /></a> [Source 1](https://github.com/pbatard/rufus) · <a href="https://rufus.ie/#download" title="Open Rufus official download or service page" aria-label="Open Rufus official download or service page" data-inta-brand="rufus"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/45e3e333ec681715ba99.png" alt="Rufus official page" width="18" height="18" valign="middle" /></a> [Source 2](https://rufus.ie/en/) · <a href="https://rufus.ie/#download" title="Open Rufus official download or service page" aria-label="Open Rufus official download or service page" data-inta-brand="rufus"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/45e3e333ec681715ba99.png" alt="Rufus official page" width="18" height="18" valign="middle" /></a> [Source 3](https://github.com/pbatard/rufus/wiki/FAQ).
+
+<a id="set-up-a-new-pc"></a>
+
+## Set up a new PC
+
+**💻 <a href="https://github.com/microsoft/winget-cli/releases/latest" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="WinGet official page" width="18" height="18" valign="middle" /></a> [WinGet](https://github.com/microsoft/winget-cli/releases/latest) · [Quick answer](https://github.com/Herbertofury/INTA/wiki/Set-up-a-new-PC) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-new-pc)**
+
+**First action:** Confirm the owner, approved applications, identity setup and recovery requirements before installing software.
+
+1. Complete the approved <a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="Windows official page" width="18" height="18" valign="middle" /></a> [Windows](https://www.microsoft.com/windows) and device-driver updates and check basic hardware operation.
+2. Use <a href="https://github.com/microsoft/winget-cli/releases/latest" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="WinGet official page" width="18" height="18" valign="middle" /></a> [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/) for approved available packages, reviewing the package identity and each application’s license.
+3. Verify sign-in, encryption recovery, backup and the user’s daily tasks before handoff.
+
+Make approved application setup repeatable while checking the complete workstation handoff.
+
+**Free use:** Free package manager; application licenses are separate.
+
+**Boundary:** <a href="https://github.com/microsoft/winget-cli/releases/latest" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="WinGet official page" width="18" height="18" valign="middle" /></a> [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/) does not replace deployment policy, application licensing or migration of user data and settings.
+
+**Evidence:** Microsoft documents package identification, installation and import through <a href="https://github.com/microsoft/winget-cli/releases/latest" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="WinGet official page" width="18" height="18" valign="middle" /></a> [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/); each package retains its own licensing. <a href="https://github.com/microsoft/winget-cli/releases/latest" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="WinGet official page" width="18" height="18" valign="middle" /></a> [Source 1](https://learn.microsoft.com/en-us/windows/package-manager/winget/) · <a href="https://github.com/microsoft/winget-cli/releases/latest" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="WinGet official page" width="18" height="18" valign="middle" /></a> [Source 2](https://learn.microsoft.com/en-us/windows/package-manager/winget/install) · <a href="https://github.com/microsoft/winget-cli/releases/latest" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="WinGet official page" width="18" height="18" valign="middle" /></a> [Source 3](https://learn.microsoft.com/en-us/windows/package-manager/winget/import).
+
+<a id="maintain-a-pc"></a>
+
+## Maintain a PC
+
+**🛠️ <a href="https://github.com/microsoft/winget-cli/releases/latest" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="WinGet official page" width="18" height="18" valign="middle" /></a> [WinGet](https://github.com/microsoft/winget-cli/releases/latest) · [Quick answer](https://github.com/Herbertofury/INTA/wiki/Maintain-a-PC) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-preventive-maintenance)**
+
+**First action:** Agree a maintenance window and confirm the backup can restore files before changing software.
+
+1. Check storage health, free space, protection status and a representative backup restore.
+2. Review available <a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="Windows official page" width="18" height="18" valign="middle" /></a> [Windows](https://www.microsoft.com/windows) and application updates; use <a href="https://github.com/microsoft/winget-cli/releases/latest" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="WinGet official page" width="18" height="18" valign="middle" /></a> [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/) only for approved package changes.
+3. Reboot in the agreed window, retest essential tasks and record the versions and remaining issues.
+
+Review and apply justified updates as part of a measured maintenance visit.
+
+**Free use:** Free package manager; application licenses are separate.
+
+**Boundary:** Review package changes individually; a bulk upgrade is not a substitute for compatibility and restart planning.
+
+**Evidence:** Microsoft documents listing and selecting upgrades with <a href="https://github.com/microsoft/winget-cli/releases/latest" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="WinGet official page" width="18" height="18" valign="middle" /></a> [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/); <a href="https://herbertofury.github.io/INTA/" title="Open INTA official download or service page" aria-label="Open INTA official download or service page" data-inta-brand="app-inta"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/70ad9f0981b05341142b.png" alt="INTA official page" width="18" height="18" valign="middle" /></a> [INTA](https://herbertofury.github.io/INTA/) maintenance adds backup and acceptance checks. <a href="https://github.com/microsoft/winget-cli/releases/latest" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="WinGet official page" width="18" height="18" valign="middle" /></a> [Source 1](https://learn.microsoft.com/en-us/windows/package-manager/winget/upgrade) · [Source 2](https://github.com/Herbertofury/INTA/wiki/Job-preventive-maintenance).
+
+<a id="start-a-repair"></a>
+
+## Start a repair
+
+**🧭 No extra download needed · [Quick answer](https://github.com/Herbertofury/INTA/wiki/Start-a-repair) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-intake-triage)**
+
+**First action:** Record the exact symptom, affected device and desired result before making changes.
+
+1. Confirm permission, the last working time and any recent change with the user.
+2. Check for spreading compromise, failing storage and missing recovery access before normal troubleshooting.
+3. Reproduce the problem, record a baseline and choose the matching guide with a clear success test.
+
+Choose the right service path and preserve recoverability before downloading utilities.
+
+**Free use:** No extra download needed.
+
+**Boundary:** Do not provoke repeated failures on damaged storage or continue routine repair during an active incident.
+
+**Evidence:** The <a href="https://herbertofury.github.io/INTA/" title="Open INTA official download or service page" aria-label="Open INTA official download or service page" data-inta-brand="app-inta"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/70ad9f0981b05341142b.png" alt="INTA official page" width="18" height="18" valign="middle" /></a> [INTA](https://herbertofury.github.io/INTA/) intake procedure records scope, recovery constraints and acceptance evidence; Microsoft documents recovery choices and their consequences. [Source 1](https://github.com/Herbertofury/INTA/wiki/Job-intake-triage) · <a href="https://support.microsoft.com/" title="Open support.microsoft.com official download or service page" aria-label="Open support.microsoft.com official download or service page" data-inta-brand="site-support-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="support.microsoft.com official page" width="18" height="18" valign="middle" /></a> [Source 2](https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows).
+
+<a id="contain-ransomware"></a>
+
+## Contain ransomware
+
+**🚨 No extra download needed · [Quick answer](https://github.com/Herbertofury/INTA/wiki/Contain-ransomware) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-ransomware-response)**
+
+**First action:** Isolate affected connections and alert the incident owner immediately if files are being encrypted or compromise is spreading.
+
+1. Disconnect affected systems from networks and protect reachable backups without destroying useful evidence.
+2. Preserve the timeline, ransom note and available logs privately; scope affected accounts and systems with the incident owner.
+3. Follow the incident plan for credential containment, clean rebuild and verified restoration before reconnecting.
+
+Contain the incident and protect recovery options before routine cleanup.
+
+**Free use:** No extra download needed for the first response.
+
+**Boundary:** Coordinate evidence and shutdown decisions with the incident lead; a clean antivirus result is not a release decision.
+
+**Evidence:** <a href="https://www.cisa.gov/" title="Open cisa.gov official download or service page" aria-label="Open cisa.gov official download or service page" data-inta-brand="site-www-cisa-gov"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/b9d3cac9cab36524676d.png" alt="cisa.gov official page" width="18" height="18" valign="middle" /></a> [CISA](https://www.cisa.gov/) and Microsoft prioritize isolation, evidence, scope assessment and a coordinated recovery process. <a href="https://www.cisa.gov/" title="Open cisa.gov official download or service page" aria-label="Open cisa.gov official download or service page" data-inta-brand="site-www-cisa-gov"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/b9d3cac9cab36524676d.png" alt="cisa.gov official page" width="18" height="18" valign="middle" /></a> [Source 1](https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf) · <a href="https://learn.microsoft.com/" title="Open learn.microsoft.com official download or service page" aria-label="Open learn.microsoft.com official download or service page" data-inta-brand="site-learn-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="learn.microsoft.com official page" width="18" height="18" valign="middle" /></a> [Source 2](https://learn.microsoft.com/en-us/security/compass/incident-response-playbook-dart-ransomware-approach).
+
+<a id="recover-an-outage"></a>
+
+## Recover an office outage
+
+**🏢 No extra download needed · [Quick answer](https://github.com/Herbertofury/INTA/wiki/Recover-an-office-outage) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-outage-recovery)**
+
+**First action:** Confirm safe power and the affected business services, then assign one recovery owner.
+
+1. Check power, UPS status and network reachability without repeatedly cycling unstable equipment.
+2. Restore dependencies in the guide’s order: network, storage, identity and the affected application services.
+3. Test a real user workflow and backup status, then record the outage timeline and remaining faults.
+
+Restore dependencies in a controlled order instead of installing an unrelated repair utility.
+
+**Free use:** No extra download needed for triage.
+
+**Boundary:** Use the organization’s infrastructure runbook and qualified electrical or hardware support where required.
+
+**Evidence:** The <a href="https://herbertofury.github.io/INTA/" title="Open INTA official download or service page" aria-label="Open INTA official download or service page" data-inta-brand="app-inta"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/70ad9f0981b05341142b.png" alt="INTA official page" width="18" height="18" valign="middle" /></a> [INTA](https://herbertofury.github.io/INTA/) outage guide supplies the service dependency sequence; Microsoft explains that an unexpected-restart event alone does not identify the cause. [Source 1](https://github.com/Herbertofury/INTA/wiki/Job-outage-recovery) · <a href="https://learn.microsoft.com/" title="Open learn.microsoft.com official download or service page" aria-label="Open learn.microsoft.com official download or service page" data-inta-brand="site-learn-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="learn.microsoft.com official page" width="18" height="18" valign="middle" /></a> [Source 2](https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/event-id-41-restart).
+
+<a id="repair-domain-trust"></a>
+
+## Repair domain sign-in
+
+**🔐 <a href="https://github.com/PowerShell/PowerShell/releases/latest" title="Open PowerShell official download or service page" aria-label="Open PowerShell official download or service page" data-inta-brand="powershell"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="PowerShell official page" width="18" height="18" valign="middle" /></a> [PowerShell](https://learn.microsoft.com/en-us/powershell/scripting/windows-powershell/starting-windows-powershell) · [Quick answer](https://github.com/Herbertofury/INTA/wiki/Repair-domain-sign-in) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-ad-trust)**
+
+**First action:** On the affected domain-member PC, check the domain DNS, time and domain-controller reachability first.
+
+1. Use existing <a href="https://learn.microsoft.com/en-us/powershell/scripting/windows-powershell/starting-windows-powershell" title="Open Windows PowerShell 5.1 official download or service page" aria-label="Open Windows PowerShell 5.1 official download or service page" data-inta-brand="app-windows-powershell-51"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="Windows PowerShell 5.1 official page" width="18" height="18" valign="middle" /></a> [Windows PowerShell 5.1](https://learn.microsoft.com/en-us/powershell/scripting/windows-powershell/starting-windows-powershell) to run the guide’s diagnostic secure-channel check on the member PC.
+2. Repair only a confirmed trust fault using an authorized account and the scoped procedure.
+3. Verify domain sign-in, a required shared resource and the secure-channel result.
+
+Test and repair the member computer’s secure channel after connectivity and time are correct.
+
+**Free use:** <a href="https://learn.microsoft.com/en-us/powershell/scripting/windows-powershell/starting-windows-powershell" title="Open Windows PowerShell 5.1 official download or service page" aria-label="Open Windows PowerShell 5.1 official download or service page" data-inta-brand="app-windows-powershell-51"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="Windows PowerShell 5.1 official page" width="18" height="18" valign="middle" /></a> [Windows PowerShell 5.1](https://learn.microsoft.com/en-us/powershell/scripting/windows-powershell/starting-windows-powershell) is already included on the target PC.
+
+**Boundary:** This member-computer test is not for domain controllers; installing <a href="https://github.com/PowerShell/PowerShell/releases/latest" title="Open PowerShell official download or service page" aria-label="Open PowerShell official download or service page" data-inta-brand="powershell"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="PowerShell official page" width="18" height="18" valign="middle" /></a> [PowerShell](https://learn.microsoft.com/en-us/powershell/) 7 or rejoining the domain is not the first step.
+
+**Evidence:** Microsoft documents secure-channel testing and repair on domain members and warns against using this cmdlet on domain controllers. <a href="https://github.com/PowerShell/PowerShell/releases/latest" title="Open PowerShell official download or service page" aria-label="Open PowerShell official download or service page" data-inta-brand="powershell"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="PowerShell official page" width="18" height="18" valign="middle" /></a> [Source 1](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/test-computersecurechannel?view=powershell-5.1) · <a href="https://learn.microsoft.com/" title="Open learn.microsoft.com official download or service page" aria-label="Open learn.microsoft.com official download or service page" data-inta-brand="site-learn-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="learn.microsoft.com official page" width="18" height="18" valign="middle" /></a> [Source 2](https://learn.microsoft.com/en-us/troubleshoot/windows-server/windows-security/broken-trust-relationship-domain-joined-device-its-domain-secure-channel-issues).
+
+Use the <a href="https://learn.microsoft.com/en-us/powershell/scripting/windows-powershell/starting-windows-powershell" title="Open Windows PowerShell 5.1 official download or service page" aria-label="Open Windows PowerShell 5.1 official download or service page" data-inta-brand="app-windows-powershell-51"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="Windows PowerShell 5.1 official page" width="18" height="18" valign="middle" /></a> [Windows PowerShell 5.1](https://learn.microsoft.com/en-us/powershell/scripting/windows-powershell/starting-windows-powershell) already present on the affected member PC; no new shell installation is needed for this procedure.
+
+<a id="troubleshoot-with-ai"></a>
+
+## Troubleshoot with AI
+
+**💡 <a href="https://chatgpt.com/download/" title="Open ChatGPT official download or service page" aria-label="Open ChatGPT official download or service page" data-inta-brand="chatgpt"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/eee807b310bb20e1fba3.png" alt="ChatGPT official page" width="18" height="18" valign="middle" /></a> [ChatGPT](https://chatgpt.com/) · [Quick answer](https://github.com/Herbertofury/INTA/wiki/Troubleshoot-with-AI) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-ai-triage)**
+
+**First action:** Prepare a redacted error, timeline and environment summary that your organization permits you to share.
+
+1. Give <a href="https://chatgpt.com/download/" title="Open ChatGPT official download or service page" aria-label="Open ChatGPT official download or service page" data-inta-brand="chatgpt"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/eee807b310bb20e1fba3.png" alt="ChatGPT official page" width="18" height="18" valign="middle" /></a> [ChatGPT](https://chatgpt.com/) the observed symptoms and ask for competing causes with one reversible discriminating test.
+2. Check the proposed action against the official documentation and the actual target before running it.
+3. Record the observed result, reject unsupported guesses and confirm the fix with the original task.
+
+Use AI to structure hypotheses and explain evidence while the technician owns execution and verification.
+
+**Free use:** Free plan available; organization approval and usage limits apply.
+
+**Boundary:** Use an approved account and sanitized data; free-plan limits apply and generated instructions can be wrong.
+
+**Evidence:** OpenAI documents free-plan access and data controls; the NIST profile identifies generative-AI risks requiring human evaluation. <a href="https://chatgpt.com/download/" title="Open ChatGPT official download or service page" aria-label="Open ChatGPT official download or service page" data-inta-brand="chatgpt"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/eee807b310bb20e1fba3.png" alt="ChatGPT official page" width="18" height="18" valign="middle" /></a> [Source 1](https://help.openai.com/en/articles/9275245-using-chatgpt-s-free-tier-faq) · <a href="https://chatgpt.com/download/" title="Open ChatGPT official download or service page" aria-label="Open ChatGPT official download or service page" data-inta-brand="chatgpt"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/eee807b310bb20e1fba3.png" alt="ChatGPT official page" width="18" height="18" valign="middle" /></a> [Source 2](https://help.openai.com/en/articles/7730893-data-controls-faq) · <a href="https://nvlpubs.nist.gov/" title="Open nvlpubs.nist.gov official download or service page" aria-label="Open nvlpubs.nist.gov official download or service page" data-inta-brand="site-nvlpubs-nist-gov"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/17d61c326e7926dbccac.png" alt="nvlpubs.nist.gov official page" width="18" height="18" valign="middle" /></a> [Source 3](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf).
+
+<a id="complete-a-handoff"></a>
+
+## Finish the job and hand over
+
+**✅ No extra download needed · [Quick answer](https://github.com/Herbertofury/INTA/wiki/Finish-the-job-and-hand-over) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-client-handoff)**
+
+**First action:** Repeat the original user task and collect acceptance evidence before closing the case.
+
+1. Verify the requested outcome and record any remaining issue or agreed limitation.
+2. Remove temporary access and case-only tools; record changes and private recovery references in the handoff template.
+3. Confirm user acceptance, the next owner and any follow-up date.
+
+Close the service job with proof, clear ownership and recoverable records.
+
+**Free use:** No extra download needed.
+
+**Boundary:** Keep passwords, recovery keys and customer evidence in the approved private record, not this public wiki.
+
+**Evidence:** The <a href="https://herbertofury.github.io/INTA/" title="Open INTA official download or service page" aria-label="Open INTA official download or service page" data-inta-brand="app-inta"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/70ad9f0981b05341142b.png" alt="INTA official page" width="18" height="18" valign="middle" /></a> [INTA](https://herbertofury.github.io/INTA/) handoff guide and template define outcome verification, access cleanup, private evidence references and ownership. [Source 1](https://github.com/Herbertofury/INTA/wiki/Job-client-handoff) · [Source 2](https://github.com/Herbertofury/INTA/wiki/Technician-Handoff).
+
+<a id="find-a-file"></a>
+
+## Find a file
+
+**🔎 <a href="https://www.voidtools.com/downloads/" title="Open Everything official download or service page" aria-label="Open Everything official download or service page" data-inta-brand="everything"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/d2d86905858d1dcfa11b.png" alt="Everything official page" width="18" height="18" valign="middle" /></a> [Everything](https://www.voidtools.com/downloads/) · [Quick answer](https://github.com/Herbertofury/INTA/wiki/Find-a-file) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-preventive-maintenance)**
+
+**First action:** Search by the known filename or extension in approved local folders.
+
+1. Open the <a href="https://www.voidtools.com/downloads/" title="Open Everything official download or service page" aria-label="Open Everything official download or service page" data-inta-brand="everything"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/d2d86905858d1dcfa11b.png" alt="Everything official page" width="18" height="18" valign="middle" /></a> [Everything](https://www.voidtools.com/) desktop app and limit indexing to the locations needed for this case.
+2. Search a distinctive part of the name, then check the result’s path and modification time.
+3. Open the correct file and remove any temporary case-only indexing settings.
+
+Locate files and folders by name using a local index instead of repeatedly browsing directories.
+
+**Free use:** The desktop application is free for commercial use under its published license.
+
+**Boundary:** Scope the index to approved locations; the separate <a href="https://www.voidtools.com/everything/server/buy/" title="Open Everything Server official download or service page" aria-label="Open Everything Server official download or service page" data-inta-brand="app-everything-server"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/d2d86905858d1dcfa11b.png" alt="Everything Server official page" width="18" height="18" valign="middle" /></a> [Everything Server](https://www.voidtools.com/everything/server/buy/) product has paid business licensing.
+
+This recommendation covers local desktop search. <a href="https://www.voidtools.com/everything/server/buy/" title="Open Everything Server official download or service page" aria-label="Open Everything Server official download or service page" data-inta-brand="app-everything-server"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/d2d86905858d1dcfa11b.png" alt="Everything Server official page" width="18" height="18" valign="middle" /></a> [Everything Server](https://www.voidtools.com/everything/server/buy/) has a separate business site license. Close case-only searches and remove temporary indexing settings at handoff.
+
+**Evidence:** The official FAQ documents filename indexing, live updates and NTFS requirements; the published license and developer guidance permit commercial desktop use. <a href="https://www.voidtools.com/downloads/" title="Open Everything official download or service page" aria-label="Open Everything official download or service page" data-inta-brand="everything"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/d2d86905858d1dcfa11b.png" alt="Everything official page" width="18" height="18" valign="middle" /></a> [Source 1](https://www.voidtools.com/faq/) · <a href="https://www.voidtools.com/downloads/" title="Open Everything official download or service page" aria-label="Open Everything official download or service page" data-inta-brand="everything"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/d2d86905858d1dcfa11b.png" alt="Everything official page" width="18" height="18" valign="middle" /></a> [Source 2](https://www.voidtools.com/License.txt) · <a href="https://www.voidtools.com/downloads/" title="Open Everything official download or service page" aria-label="Open Everything official download or service page" data-inta-brand="everything"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/d2d86905858d1dcfa11b.png" alt="Everything official page" width="18" height="18" valign="middle" /></a> [Source 3](https://www.voidtools.com/forum/viewtopic.php?t=7508) · <a href="https://www.voidtools.com/everything/server/buy/" title="Open Everything Server official download or service page" aria-label="Open Everything Server official download or service page" data-inta-brand="app-everything-server"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/d2d86905858d1dcfa11b.png" alt="Everything Server official page" width="18" height="18" valign="middle" /></a> [Source 4](https://www.voidtools.com/everything/server/buy/).
+
+<a id="inspect-network-traffic"></a>
+
+## Inspect network traffic
+
+**🌐 <a href="https://www.wireshark.org/download.html" title="Open Wireshark official download or service page" aria-label="Open Wireshark official download or service page" data-inta-brand="wireshark"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/33a35901195e8f6ace76.png" alt="Wireshark official page" width="18" height="18" valign="middle" /></a> [Wireshark](https://www.wireshark.org/download.html) · [Quick answer](https://github.com/Herbertofury/INTA/wiki/Inspect-network-traffic) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-network-dns)**
+
+**First action:** Use packet capture only after basic link, address, gateway and DNS checks have narrowed the fault.
+
+1. Get authorization and choose the smallest interface, host and time window that can reproduce the issue.
+2. Capture the failing request in <a href="https://www.wireshark.org/download.html" title="Open Wireshark official download or service page" aria-label="Open Wireshark official download or service page" data-inta-brand="wireshark"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/33a35901195e8f6ace76.png" alt="Wireshark official page" width="18" height="18" valign="middle" /></a> [Wireshark](https://www.wireshark.org/) and inspect the relevant DNS or connection exchange.
+3. Apply one evidenced fix, repeat the request and store the capture only in the private case record.
+
+Explain a stubborn DNS or TCP failure with a narrowly scoped packet capture after basic connection checks.
+
+**Free use:** Free GPL software; on <a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="Windows official page" width="18" height="18" valign="middle" /></a> [Windows](https://www.microsoft.com/windows), <a href="https://npcap.com/" title="Open Npcap official download or service page" aria-label="Open Npcap official download or service page" data-inta-brand="app-npcap"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/6eec429c52af3858f27d.png" alt="Npcap official page" width="18" height="18" valign="middle" /></a> [Npcap](https://npcap.com/)’s free-use exception covers copies used only with <a href="https://www.wireshark.org/download.html" title="Open Wireshark official download or service page" aria-label="Open Wireshark official download or service page" data-inta-brand="wireshark"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/33a35901195e8f6ace76.png" alt="Wireshark official page" width="18" height="18" valign="middle" /></a> [Wireshark](https://www.wireshark.org/).
+
+**Boundary:** Start with the guide’s address, gateway and DNS checks; capture only authorized traffic and keep case data private.
+
+Use the official package with its supported <a href="https://npcap.com/" title="Open Npcap official download or service page" aria-label="Open Npcap official download or service page" data-inta-brand="app-npcap"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/6eec429c52af3858f27d.png" alt="Npcap official page" width="18" height="18" valign="middle" /></a> [capture driver](https://npcap.com/guide/index.html).
+
+**Evidence:** The official guide documents packet inspection and filtering; the capture-driver publisher confirms the relevant free-use exception. <a href="https://www.wireshark.org/download.html" title="Open Wireshark official download or service page" aria-label="Open Wireshark official download or service page" data-inta-brand="wireshark"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/33a35901195e8f6ace76.png" alt="Wireshark official page" width="18" height="18" valign="middle" /></a> [Source 1](https://www.wireshark.org/docs/wsug_html_chunked/ChapterIntroduction.html) · <a href="https://npcap.com/" title="Open Npcap official download or service page" aria-label="Open Npcap official download or service page" data-inta-brand="app-npcap"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/6eec429c52af3858f27d.png" alt="Npcap official page" width="18" height="18" valign="middle" /></a> [Source 2](https://npcap.com/guide/index.html) · <a href="https://www.wireshark.org/download.html" title="Open Wireshark official download or service page" aria-label="Open Wireshark official download or service page" data-inta-brand="wireshark"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/33a35901195e8f6ace76.png" alt="Wireshark official page" width="18" height="18" valign="middle" /></a> [Source 3](https://www.wireshark.org/docs/wsdg_html_chunked/ChLibsPcap).
+
+<a id="suspected-ram-fault"></a>
+
+## Test memory
+
+**🧪 <a href="https://www.memtest.org/#download" title="Open Memtest86+ official download or service page" aria-label="Open Memtest86+ official download or service page" data-inta-brand="memtest86plus"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/fc200e9766d93b406deb.png" alt="Memtest86+ official page" width="18" height="18" valign="middle" /></a> [Memtest86+](https://www.memtest.org/#download) · [Quick answer](https://github.com/Herbertofury/INTA/wiki/Test-memory) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-hardware-bsod)**
+
+**First action:** Use this branch when crash evidence suggests memory instability, after recording firmware and overclock settings.
+
+1. Create the supported <a href="https://www.memtest.org/#download" title="Open Memtest86+ official download or service page" aria-label="Open Memtest86+ official download or service page" data-inta-brand="memtest86plus"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/fc200e9766d93b406deb.png" alt="Memtest86+ official page" width="18" height="18" valign="middle" /></a> [Memtest86+](https://www.memtest.org/) boot media and preserve recovery keys before any necessary firmware change.
+2. Boot the test, record passes and errors, and isolate modules or slots using the hardware guide.
+3. Retest the corrected configuration and restore the intended firmware settings.
+
+Test memory outside the running operating system when crash evidence points to RAM or memory stability.
+
+**Free use:** Free GPL-2.0 software for personal and business use.
+
+**Boundary:** Record firmware settings and test duration; memory errors need isolation, and a passing run does not rule out other crash causes.
+
+Check the project’s current boot and Secure Boot instructions. Preserve recovery keys before firmware changes and restore the intended firmware configuration afterward.
+
+**Evidence:** The official project documents independent boot testing, error investigation and supported firmware/platform requirements. <a href="https://www.memtest.org/#download" title="Open Memtest86+ official download or service page" aria-label="Open Memtest86+ official download or service page" data-inta-brand="memtest86plus"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/fc200e9766d93b406deb.png" alt="Memtest86+ official page" width="18" height="18" valign="middle" /></a> [Source 1](https://www.memtest.org/) · <a href="https://www.memtest.org/#download" title="Open Memtest86+ official download or service page" aria-label="Open Memtest86+ official download or service page" data-inta-brand="memtest86plus"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/fc200e9766d93b406deb.png" alt="Memtest86+ official page" width="18" height="18" valign="middle" /></a> [Source 2](https://github.com/memtest86plus/memtest86plus) · <a href="https://ftp.gnu.org/gnu/ddrescue/" title="Open gnu.org official download or service page" aria-label="Open gnu.org official download or service page" data-inta-brand="site-www-gnu-org"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/5599e1400b179d1550a0.png" alt="gnu.org official page" width="18" height="18" valign="middle" /></a> [Source 3](https://www.gnu.org/licenses/gpl-faq.html#DoesTheGPLAllowUseOfTheProgramForAnyPurpose).
+
+<a id="check-file"></a>
+
+## Check a suspicious file
+
+**[Quick answer](https://github.com/Herbertofury/INTA/wiki/Check-a-suspicious-file) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-malware-removal) · [Online toolkit](https://herbertofury.github.io/INTA/#online?task=check-file)**
+
+**First action:** Calculate the file hash locally and search for an existing report before sending file bytes to a service.
+
+1. Calculate the file hash locally and search for an existing report before sending file bytes to a service.
+2. Compare detection names, report age, signer and behavior; choose a sandbox when you need to understand execution.
+3. Record the exact hash and findings, then use the malware guide to verify the affected endpoint and choose cleanup or rebuild.
+
+Start with an existing hash report, then choose static or behavioral analysis for the question that remains.
+
+| Choice | Use it for | Access |
+| --- | --- | --- |
+| <a href="https://www.virustotal.com/gui/home/upload" title="Open VirusTotal official download or service page" aria-label="Open VirusTotal official download or service page" data-inta-brand="virustotal"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/1eb5465608476b270e81.png" alt="VirusTotal official page" width="18" height="18" valign="middle" /></a> [VirusTotal](https://www.virustotal.com/) · <a href="https://www.virustotal.com/gui/home/upload" title="Open VirusTotal official download or service page" aria-label="Open VirusTotal official download or service page" data-inta-brand="virustotal"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/1eb5465608476b270e81.png" alt="VirusTotal official page" width="18" height="18" valign="middle" /></a> [Open service](https://www.virustotal.com/gui/home/upload) | File and URL reputation | Public web analysis; paid Google Threat Intelligence and separately entitled Private Scanning. Public API access has separate usage limits. |
+| <a href="https://metadefender.com/" title="Open OPSWAT MetaDefender Cloud official download or service page" aria-label="Open OPSWAT MetaDefender Cloud official download or service page" data-inta-brand="metadefender-cloud"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/8b627806c51da93dbcda.png" alt="OPSWAT MetaDefender Cloud official page" width="18" height="18" valign="middle" /></a> [OPSWAT MetaDefender Cloud](https://metadefender.com/product/community) · <a href="https://metadefender.com/" title="Open OPSWAT MetaDefender Cloud official download or service page" aria-label="Open OPSWAT MetaDefender Cloud official download or service page" data-inta-brand="metadefender-cloud"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/8b627806c51da93dbcda.png" alt="OPSWAT MetaDefender Cloud official page" width="18" height="18" valign="middle" /></a> [Open service](https://metadefender.com/) | Independent multiscanner evidence | Free community access with quotas; paid plans add private scan and private processing options. |
+
+**Boundary:** Use existing reports when possible and choose a submission mode appropriate to the input; a clean result is limited evidence.
+
+**Evidence:** <a href="https://www.virustotal.com/gui/home/upload" title="Open VirusTotal official download or service page" aria-label="Open VirusTotal official download or service page" data-inta-brand="virustotal"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/1eb5465608476b270e81.png" alt="VirusTotal official page" width="18" height="18" valign="middle" /></a> [Source 1](https://docs.virustotal.com/docs/how-it-works) · <a href="https://gtidocs.virustotal.com/" title="Open gtidocs.virustotal.com official download or service page" aria-label="Open gtidocs.virustotal.com official download or service page" data-inta-brand="site-gtidocs-virustotal-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/6a9e9af39b361087c19b.png" alt="gtidocs.virustotal.com official page" width="18" height="18" valign="middle" /></a> [Source 2](https://gtidocs.virustotal.com/docs/private-scanning) · <a href="https://docs.virustotal.com/" title="Open docs.virustotal.com official download or service page" aria-label="Open docs.virustotal.com official download or service page" data-inta-brand="site-docs-virustotal-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/3cd54e96555f23589c0d.png" alt="docs.virustotal.com official page" width="18" height="18" valign="middle" /></a> [Source 3](https://docs.virustotal.com/reference/analyse-binary) · <a href="https://metadefender.com/" title="Open OPSWAT MetaDefender Cloud official download or service page" aria-label="Open OPSWAT MetaDefender Cloud official download or service page" data-inta-brand="metadefender-cloud"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/8b627806c51da93dbcda.png" alt="OPSWAT MetaDefender Cloud official page" width="18" height="18" valign="middle" /></a> [Source 4](https://metadefender.com/product/community) · <a href="https://metadefender.com/" title="Open OPSWAT MetaDefender Cloud official download or service page" aria-label="Open OPSWAT MetaDefender Cloud official download or service page" data-inta-brand="metadefender-cloud"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/8b627806c51da93dbcda.png" alt="OPSWAT MetaDefender Cloud official page" width="18" height="18" valign="middle" /></a> [Source 5](https://www.opswat.com/docs/mdcloud/operation/homepage) · <a href="https://www.opswat.com/" title="Open opswat.com official download or service page" aria-label="Open opswat.com official download or service page" data-inta-brand="site-www-opswat-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/75cd54daca3ef5e6d594.png" alt="opswat.com official page" width="18" height="18" valign="middle" /></a> [Source 6](https://www.opswat.com/docs/mdcloud/compliance/responsibility-matrix).
+
+<a id="check-link"></a>
+
+## Inspect a suspicious link
+
+**[Quick answer](https://github.com/Herbertofury/INTA/wiki/Check-a-suspicious-link) · [Complete procedure](https://github.com/Herbertofury/INTA/wiki/Job-malware-removal) · [Online toolkit](https://herbertofury.github.io/INTA/#online?task=check-link)**
+
+**First action:** Copy the destination as text and search existing reports; inspect the hostname before following a link.
+
+1. Copy the destination as text and search existing reports; inspect the hostname before following a link.
+2. For a new scan, choose a visibility mode suitable for the URL; use an existing report, hostname lookup or appropriate private workflow for a token-bearing link. Record any input redaction because it can change page behavior.
+3. Compare redirects, page requests and reputation; follow the [incident guide](https://github.com/Herbertofury/INTA/wiki/Contain-ransomware) if someone entered credentials or downloaded a payload.
+
+Combine reputation with redirects and page behavior without opening the destination on the customer’s workstation.
+
+| Choice | Use it for | Access |
+| --- | --- | --- |
+| <a href="https://urlscan.io/" title="Open urlscan.io official download or service page" aria-label="Open urlscan.io official download or service page" data-inta-brand="urlscan"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/27de5a5584035a1ad847.png" alt="urlscan.io official page" width="18" height="18" valign="middle" /></a> [urlscan.io](https://urlscan.io/) · <a href="https://urlscan.io/" title="Open urlscan.io official download or service page" aria-label="Open urlscan.io official download or service page" data-inta-brand="urlscan"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/27de5a5584035a1ad847.png" alt="urlscan.io official page" width="18" height="18" valign="middle" /></a> [Open service](https://urlscan.io/) | Redirects and page requests | Free community service with quotas; paid plans add hunting, feeds and advanced capabilities. |
+| <a href="https://transparencyreport.google.com/safe-browsing/search" title="Open Google Safe Browsing Site Status official download or service page" aria-label="Open Google Safe Browsing Site Status official download or service page" data-inta-brand="google-safe-browsing"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4a3cfc17be3f4e8ad2c8.png" alt="Google Safe Browsing Site Status official page" width="18" height="18" valign="middle" /></a> [Google Safe Browsing Site Status](https://safebrowsing.google.com/) · <a href="https://transparencyreport.google.com/safe-browsing/search" title="Open Google Safe Browsing Site Status official download or service page" aria-label="Open Google Safe Browsing Site Status official download or service page" data-inta-brand="google-safe-browsing"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4a3cfc17be3f4e8ad2c8.png" alt="Google Safe Browsing Site Status official page" width="18" height="18" valign="middle" /></a> [Open service](https://transparencyreport.google.com/safe-browsing/search) | Confirm the Google classification behind a browser warning. | Free public Site Status lookup; API products have separate terms. |
+| <a href="https://checkphish.bolster.ai/" title="Open CheckPhish official download or service page" aria-label="Open CheckPhish official download or service page" data-inta-brand="checkphish"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/6af9ae40d5843099c148.png" alt="CheckPhish official page" width="18" height="18" valign="middle" /></a> [CheckPhish](https://checkphish.bolster.ai/) · <a href="https://checkphish.bolster.ai/" title="Open CheckPhish official download or service page" aria-label="Open CheckPhish official download or service page" data-inta-brand="checkphish"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/6af9ae40d5843099c148.png" alt="CheckPhish official page" width="18" height="18" valign="middle" /></a> [Open service](https://checkphish.bolster.ai/) | Investigate a possible brand-impersonation or phishing landing page. | Free initial URL scan; signup expands scans and API options; Bolster commercial plans are separate. |
+
+**Boundary:** Use existing reports when possible and choose a submission mode appropriate to the input; a clean result is limited evidence.
+
+**Evidence:** <a href="https://urlscan.io/" title="Open urlscan.io official download or service page" aria-label="Open urlscan.io official download or service page" data-inta-brand="urlscan"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/27de5a5584035a1ad847.png" alt="urlscan.io official page" width="18" height="18" valign="middle" /></a> [Source 1](https://docs.urlscan.io/pages/faq) · <a href="https://docs.urlscan.io/" title="Open docs.urlscan.io official download or service page" aria-label="Open docs.urlscan.io official download or service page" data-inta-brand="site-docs-urlscan-io"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/27de5a5584035a1ad847.png" alt="docs.urlscan.io official page" width="18" height="18" valign="middle" /></a> [Source 2](https://docs.urlscan.io/pages/visibility) · <a href="https://urlscan.io/" title="Open urlscan.io official download or service page" aria-label="Open urlscan.io official download or service page" data-inta-brand="urlscan"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/27de5a5584035a1ad847.png" alt="urlscan.io official page" width="18" height="18" valign="middle" /></a> [Source 3](https://urlscan.io/about/) · <a href="https://transparencyreport.google.com/safe-browsing/search" title="Open Google Safe Browsing Site Status official download or service page" aria-label="Open Google Safe Browsing Site Status official download or service page" data-inta-brand="google-safe-browsing"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4a3cfc17be3f4e8ad2c8.png" alt="Google Safe Browsing Site Status official page" width="18" height="18" valign="middle" /></a> [Source 4](https://safebrowsing.google.com/) · <a href="https://transparencyreport.google.com/safe-browsing/search" title="Open Google Safe Browsing Site Status official download or service page" aria-label="Open Google Safe Browsing Site Status official download or service page" data-inta-brand="google-safe-browsing"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4a3cfc17be3f4e8ad2c8.png" alt="Google Safe Browsing Site Status official page" width="18" height="18" valign="middle" /></a> [Source 5](https://transparencyreport.google.com/safe-browsing/search) · <a href="https://checkphish.bolster.ai/" title="Open CheckPhish official download or service page" aria-label="Open CheckPhish official download or service page" data-inta-brand="checkphish"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/6af9ae40d5843099c148.png" alt="CheckPhish official page" width="18" height="18" valign="middle" /></a> [Source 6](https://checkphish.bolster.ai/) · <a href="https://checkphish.bolster.ai/" title="Open CheckPhish official download or service page" aria-label="Open CheckPhish official download or service page" data-inta-brand="checkphish"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/6af9ae40d5843099c148.png" alt="CheckPhish official page" width="18" height="18" valign="middle" /></a> [Source 7](https://checkphish.bolster.ai/live-url-scan/) · <a href="https://bolster.ai/" title="Open bolster.ai official download or service page" aria-label="Open bolster.ai official download or service page" data-inta-brand="site-bolster-ai"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/6ea0f90d59440a70cc70.png" alt="bolster.ai official page" width="18" height="18" valign="middle" /></a> [Source 8](https://bolster.ai/kbarticles/scan-apis-for-checkphish-users).
+
+## ➜ Continue
+
+Use the [Decision Desk](https://github.com/Herbertofury/INTA/wiki/Decision-Desk) when the symptom spans several jobs, the [complete Tool Directory](https://github.com/Herbertofury/INTA/wiki/Tool-Directory) for specialist alternatives, and [Service Evidence](https://github.com/Herbertofury/INTA/wiki/Service-Evidence) for the proof needed at handoff.
+
+The shared starting rows come from the [quick-start catalog](https://github.com/Herbertofury/INTA/blob/main/data/quick-start.json). Update its evidence and limits when changing a recommendation, following the [Knowledge Standards](https://github.com/Herbertofury/INTA/wiki/Knowledge-Standards).
+
+---
+
+Editorial review: **2026-11-26** · [Review standard](https://github.com/Herbertofury/INTA/wiki/Knowledge-Standards) · [Suggest a correction](https://github.com/Herbertofury/INTA/issues/new/choose)
