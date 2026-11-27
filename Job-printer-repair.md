@@ -270,6 +270,18 @@ Get-PrinterPort | Format-List *
 
 - [ ] Cancel only the affected user’s stuck job when possible. Coordinate before restarting the Print Spooler because that affects other queues. On a shared print server, identify all affected users and obtain a service window before clearing queues or replacing a shared driver.
 
+**<a href="https://github.com/PowerShell/PowerShell/releases/latest" title="Open PowerShell official download or service page" aria-label="Open PowerShell official download or service page" data-inta-brand="powershell"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="PowerShell official page" width="18" height="18" valign="middle" /></a> [PowerShell](https://learn.microsoft.com/en-us/powershell/) (Run as Administrator) · Restart the local print spooler only after confirming the spooler is stuck and the affected queues and active jobs have been reviewed.:**
+
+```text
+Restart-Service -Name Spooler
+```
+
+> **Before running:** Interrupts printing and may affect every queue hosted by this PC or print server. Obtain approval, record/cancel only the identified stuck job through the supported queue UI, and avoid running against a shared print server without its owner.
+
+**Official command reference:** <a href="https://www.microsoft.com/" title="Open microsoft.com official download or service page" aria-label="Open microsoft.com official download or service page" data-inta-brand="site-www-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="microsoft.com official page" width="18" height="18" valign="middle" /></a> [Microsoft Restart-Service documentation](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/restart-service)
+
+**Command legend:** <a href="https://www.microsoft.com/" title="Open microsoft.com official download or service page" aria-label="Open microsoft.com official download or service page" data-inta-brand="site-www-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="microsoft.com official page" width="18" height="18" valign="middle" /></a> [Microsoft Restart-Service documentation](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.management/restart-service) · [Return to the step context](#step-04).
+
 <a id="step-05"></a>
 
 <a id="05--use-the-supported-driver-path"></a>
