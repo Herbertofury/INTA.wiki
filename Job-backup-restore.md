@@ -168,6 +168,18 @@ Work in order, record the result of each step, and change route when the evidenc
 
 - [ ] List protected devices, folders, application data, backup destination, retention, encryption keys, and the last successful job. Confirm the person covering an outage can obtain the credentials. Identify data that lives outside the usual Documents/Desktop folders.
 
+**CMD (Run as Administrator) · List discoverable <a href="https://learn.microsoft.com/en-us/windows-server/" title="Open Windows Server official download or service page" aria-label="Open Windows Server official download or service page" data-inta-brand="app-windows-server"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="Windows Server official page" width="18" height="18" valign="middle" /></a> [Windows Server](https://learn.microsoft.com/en-us/windows-server/) Backup versions before selecting a recovery point; verify the destination and scope separately.:**
+
+```text
+wbadmin get versions
+```
+
+> **Before running:** Read-only query. A listed version is not proof that the data can be restored; perform a test restore to an isolated destination.
+
+**Official command reference:** <a href="https://www.microsoft.com/" title="Open microsoft.com official download or service page" aria-label="Open microsoft.com official download or service page" data-inta-brand="site-www-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="microsoft.com official page" width="18" height="18" valign="middle" /></a> [Microsoft wbadmin get versions documentation](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wbadmin-get-versions)
+
+**Command legend:** <a href="https://www.microsoft.com/" title="Open microsoft.com official download or service page" aria-label="Open microsoft.com official download or service page" data-inta-brand="site-www-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="microsoft.com official page" width="18" height="18" valign="middle" /></a> [Microsoft wbadmin get versions documentation](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/wbadmin-get-versions) · [Return to the step context](#step-01).
+
 <a id="step-02"></a>
 
 ### 02 · Inspect repository and job health
