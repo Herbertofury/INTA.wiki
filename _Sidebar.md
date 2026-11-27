@@ -2,7 +2,7 @@
 
 ## <a href="https://herbertofury.github.io/INTA/" title="Open INTA official download or service page" aria-label="Open INTA official download or service page" data-inta-brand="app-inta"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/70ad9f0981b05341142b.png" alt="INTA official page" width="18" height="18" valign="middle" /></a> [INTA](https://herbertofury.github.io/INTA/) knowledge base
 
-**[🏠 Home](Home)** · **[🧰 Open hub](https://herbertofury.github.io/INTA/)** · **[🗺️ Service map](Service-Map)** · **[⚡ Quick commands](Quick-Commands)** · **[⌨️ Command Center](Command-Center)**
+**[🏠 Home](Home)** · **[🧰 Open hub](https://herbertofury.github.io/INTA/)** · **[🗺️ Service map](Service-Map)**
 
 <a id="playbook-groups"></a>
 
@@ -33,7 +33,7 @@
 
 ### 🌐 Online tools
 
-- **[Open all 85 online services](Online-Tools)**
+- **[Open all 125 online services](Online-Tools)**
 - **[Files, sandboxes & ransomware](Online-file-analysis)**
 - **[Suspicious links & phishing](Online-url-phishing)**
 - **[IP, domain & threat intelligence](Online-threat-intelligence)**
@@ -80,8 +80,11 @@ Tool name = official page. File buttons name the platform; built-in tools open i
 ### Reference
 
 - [Decision desk](Decision-Desk)
+- [⚡ Command Center](Command-Center)
+- [⚡ Quick commands](Quick-Commands)
 - [All playbooks](Playbooks)
 - [Complete tool directory](Tool-Directory)
+- [Updates & Maintenance](Updates-and-Maintenance)
 - [Methods](Methods)
 - [Rescue media](Rescue-Media)
 - [Intake and handoff](Technician-Handoff)
