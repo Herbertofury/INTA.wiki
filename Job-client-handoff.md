@@ -6,9 +6,11 @@
 
 Turn completed technical work into proof the customer can use, with clean access and an actionable service record.
 
-**Getting started** · Starter · 10–20 min · 6 steps
+**Getting started** · Starter · 10–20 min · 15 steps
 
 [Tools and useful links](#working-kit) · [Quick answer](#quick-answer) · [Next action](#next-action) · [Specific fixes](#specific-fixes) · [Decision route](#decision-route) · [Tools](#toolkit) · [Procedure](#walkthrough) · [Verification](#acceptance) · [Sources](#sources) · [Interactive checklist](https://herbertofury.github.io/INTA/#job/client-handoff)
+
+**[Open the dedicated nine-step Checklist tab](https://herbertofury.github.io/INTA/#checklist)**
 
 <a id="working-kit"></a>
 
@@ -20,7 +22,7 @@ Turn completed technical work into proof the customer can use, with clean access
 
 | Use this for | Official tool + exact action |
 | --- | --- |
-| Comparing a saved configuration with the changed version or checking a copied folder before accepting a repair or migration. | **[WinMerge](https://winmerge.org/)** · [Official page](https://winmerge.org/) · **[Download Windows x64 portable · ZIP](https://github.com/WinMerge/winmerge/releases/download/v2.16.60/winmerge-2.16.60-x64-exe.zip)** |
+| Comparing a saved configuration with the changed version or checking a copied folder before accepting a repair or migration. | **<a href="https://winmerge.org/" title="Open WinMerge official download or service page" aria-label="Open WinMerge official download or service page" data-inta-brand="winmerge"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/c4f7dc7d0860459ed769.png" alt="" width="18" height="18" valign="middle" /></a> [WinMerge](https://winmerge.org/)** · <a href="https://winmerge.org/" title="Open WinMerge official download or service page" aria-label="Open WinMerge official download or service page" data-inta-brand="winmerge"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/c4f7dc7d0860459ed769.png" alt="" width="18" height="18" valign="middle" /></a> [Official page](https://winmerge.org/) · **<a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Download Windows x64 portable · ZIP](https://github.com/WinMerge/winmerge/releases/download/v2.16.60/winmerge-2.16.60-x64-exe.zip)** |
 
 ### Close the case
 
@@ -121,7 +123,7 @@ Select a tool for the next diagnostic or repair step. Check its platform, access
 
 | Tool / official page + download | Use it for | Platform & access | Documentation |
 | --- | --- | --- | --- |
-| **[WinMerge](https://winmerge.org/)** · [Official page](https://winmerge.org/) · **[Download Windows x64 portable · ZIP](https://github.com/WinMerge/winmerge/releases/download/v2.16.60/winmerge-2.16.60-x64-exe.zip)** | Comparing a saved configuration with the changed version or checking a copied folder before accepting a repair or migration. | [Windows](https://www.microsoft.com/windows); Free and open source under GPL-2.0-or-later | [Open guide](https://manual.winmerge.org/en/) |
+| **<a href="https://winmerge.org/" title="Open WinMerge official download or service page" aria-label="Open WinMerge official download or service page" data-inta-brand="winmerge"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/c4f7dc7d0860459ed769.png" alt="" width="18" height="18" valign="middle" /></a> [WinMerge](https://winmerge.org/)** · <a href="https://winmerge.org/" title="Open WinMerge official download or service page" aria-label="Open WinMerge official download or service page" data-inta-brand="winmerge"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/c4f7dc7d0860459ed769.png" alt="" width="18" height="18" valign="middle" /></a> [Official page](https://winmerge.org/) · **<a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Download Windows x64 portable · ZIP](https://github.com/WinMerge/winmerge/releases/download/v2.16.60/winmerge-2.16.60-x64-exe.zip)** | Comparing a saved configuration with the changed version or checking a copied folder before accepting a repair or migration. | <a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Windows](https://www.microsoft.com/windows); Free and open source under GPL-2.0-or-later | <a href="https://winmerge.org/" title="Open WinMerge official download or service page" aria-label="Open WinMerge official download or service page" data-inta-brand="winmerge"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/c4f7dc7d0860459ed769.png" alt="" width="18" height="18" valign="middle" /></a> [Open guide](https://manual.winmerge.org/en/) |
 
 <a id="walkthrough"></a>
 
@@ -131,55 +133,136 @@ Select a tool for the next diagnostic or repair step. Check its platform, access
 
 Work in order, record the result of each step, and change route when the evidence calls for it.
 
-### Technician closeout checklist
+<a id="step-closeout-protect"></a>
 
-[Open the interactive Checklist tab](https://herbertofury.github.io/INTA/#checklist) to mark off steps, open official tools and installers, and print or export your progress.
+### 01 · Protect data and establish the baseline
 
-1. Protect data and record the baseline. [Backup and restore](https://github.com/Herbertofury/INTA/wiki/Job-backup-restore) · [Failing-drive triage](https://github.com/Herbertofury/INTA/wiki/Job-failing-drive)
-2. Contain and remove malware. [Malware playbook](https://github.com/Herbertofury/INTA/wiki/Job-malware-removal)
-3. Update Windows and approved apps. [Windows Update playbook](https://github.com/Herbertofury/INTA/wiki/Job-windows-update) · [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
-4. Review drivers and BIOS/UEFI. [Official driver guidance](https://support.microsoft.com/en-us/windows/hardware/drivers/update-drivers-through-device-manager-in-windows) · [BitLocker and firmware](https://learn.microsoft.com/en-us/troubleshoot/windows-client/windows-security/suspend-bitlocker-protection-non-Microsoft-updates)
-5. Optimize and verify a measurable gain. [Performance playbook](https://github.com/Herbertofury/INTA/wiki/Job-slow-pc) · [MangoDisk](https://mangodisk.app/)
-6. Restart and retest the original problem. [Windows recovery options](https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows)
-7. Remove job tools and temporary access while keeping the repairs and chosen antivirus. [Remote support playbook](https://github.com/Herbertofury/INTA/wiki/Job-remote-support)
-8. Record billable hours and prepare an editable invoice draft. [Kimai](https://www.kimai.org/) · [LibreOffice](https://www.libreoffice.org/download/)
-9. Hand back the PC and record anything deferred. [Technician handoff template](https://github.com/Herbertofury/INTA/wiki/Technician-Handoff)
+- [ ] Record the original failure and acceptance test. Confirm a recent backup and open a sample restored file. If storage may be failing, stop writes, updates, and scans; stage recovery before maintenance.
 
-### Detailed handoff procedure
+- [Backup and restore](https://github.com/Herbertofury/INTA/wiki/Job-backup-restore)
+- [Failing drive triage](https://github.com/Herbertofury/INTA/wiki/Job-failing-drive)
+
+<a id="step-closeout-threats"></a>
+
+### 02 · Contain and remove malware
+
+- [ ] If compromise is active or suspected, isolate first and follow the incident process. Review the active antivirus, run the appropriate scan, verify disposition, and escalate recurring detections. Fix browser notification spam at its exact origin, not by wiping the browser.
+
+- [Malware playbook](https://github.com/Herbertofury/INTA/wiki/Job-malware-removal)
+- [Ransomware response](https://github.com/Herbertofury/INTA/wiki/Job-ransomware-response)
+- <a href="https://support.microsoft.com/en-us/windows/security/windows-security/windows-security-app-overview" title="Open Windows Security official download or service page" aria-label="Open Windows Security official download or service page" data-inta-brand="app-windows-security"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Windows Security](https://support.microsoft.com/en-us/defender/troubleshoot-problems-with-detecting-and-removing-malware)
+
+<a id="step-closeout-updates"></a>
+
+### 03 · Patch <a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Windows](https://www.microsoft.com/windows) and the apps in use
+
+- [ ] Once the machine is safe to use, apply supported <a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Windows](https://www.microsoft.com/windows) and approved app security updates. Save work and restart as needed. Recheck update history, pending restart, and the important apps. Avoid forcing an unsupported <a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Windows](https://www.microsoft.com/windows) upgrade.
+
+- <a href="https://learn.microsoft.com/en-us/windows/deployment/update/" title="Open Windows Update official download or service page" aria-label="Open Windows Update official download or service page" data-inta-brand="app-windows-update"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Windows Update playbook](https://github.com/Herbertofury/INTA/wiki/Job-windows-update)
+- <a href="https://learn.microsoft.com/en-us/windows/package-manager/winget/" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/) · <a href="https://learn.microsoft.com/en-us/windows/package-manager/winget/" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Official page](https://learn.microsoft.com/en-us/windows/package-manager/winget/) · **<a href="https://learn.microsoft.com/en-us/windows/package-manager/winget/" title="Open WinGet official download or service page" aria-label="Open WinGet official download or service page" data-inta-brand="winget"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Download App Installer · MSIXBUNDLE](https://github.com/microsoft/winget-cli/releases/download/v1.29.380/Microsoft.DesktopAppInstaller_8wekyb3d8bbwe.msixbundle)**
+
+<a id="step-closeout-drivers"></a>
+
+### 04 · Review drivers and BIOS / UEFI
+
+- [ ] Update drivers only when applicable, from <a href="https://learn.microsoft.com/en-us/windows/deployment/update/" title="Open Windows Update official download or service page" aria-label="Open Windows Update official download or service page" data-inta-brand="app-windows-update"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Windows Update](https://learn.microsoft.com/en-us/windows/deployment/update/) or the exact device OEM. Flash firmware only for a relevant fix, security advisory, or component requirement. Match model and revision, use stable AC power, confirm recovery key availability and follow the OEM encryption procedure. Verify boot, target version, and encryption afterward.
+
+- <a href="https://support.microsoft.com/en-us/windows/hardware/drivers/update-drivers-through-device-manager-in-windows" title="Open Official OEM driver and firmware portals official download or service page" aria-label="Open Official OEM driver and firmware portals official download or service page" data-inta-brand="oem-drivers"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [OEM driver support](https://support.microsoft.com/en-us/windows/hardware/drivers/update-drivers-through-device-manager-in-windows) · <a href="https://support.microsoft.com/en-us/windows/hardware/drivers/update-drivers-through-device-manager-in-windows" title="Open Official OEM driver and firmware portals official download or service page" aria-label="Open Official OEM driver and firmware portals official download or service page" data-inta-brand="oem-drivers"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Official page](https://support.microsoft.com/en-us/windows/hardware/drivers/update-drivers-through-device-manager-in-windows) · **<a href="https://support.microsoft.com/en-us/windows/hardware/drivers/update-drivers-through-device-manager-in-windows" title="Open Official OEM driver and firmware portals official download or service page" aria-label="Open Official OEM driver and firmware portals official download or service page" data-inta-brand="oem-drivers"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Find the correct driver source](https://support.microsoft.com/en-us/windows/hardware/drivers/update-drivers-through-device-manager-in-windows)**
+- <a href="https://support.microsoft.com/" title="Open support.microsoft.com official download or service page" aria-label="Open support.microsoft.com official download or service page" data-inta-brand="site-support-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Driver update guidance](https://support.microsoft.com/en-gb/windows/hardware/drivers/automatically-get-recommended-and-updated-hardware-drivers)
+- <a href="https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/" title="Open BitLocker official download or service page" aria-label="Open BitLocker official download or service page" data-inta-brand="app-bitlocker"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [BitLocker and firmware](https://learn.microsoft.com/en-us/troubleshoot/windows-client/windows-security/suspend-bitlocker-protection-non-Microsoft-updates)
+
+<a id="step-closeout-tune"></a>
+
+### 05 · Optimize and verify a measurable gain
+
+- [ ] Measure the original bottleneck. Make targeted, reversible changes; retest the same workload. Free only approved space and preserve user files, security controls, and rollback data. Make minimum space for updates earlier only when required.
+
+- [Performance playbook](https://github.com/Herbertofury/INTA/wiki/Job-slow-pc)
+- [MangoDisk official page](https://mangodisk.app/)
+- <a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Download Windows installer · EXE](https://github.com/harry0703/MangoDisk/releases/download/v2.1.1/MangoDisk-2.1.1-windows.exe)
+
+<a id="step-closeout-verify"></a>
+
+### 06 · Restart and prove the original fix
+
+- [ ] Retest the original task under the user’s normal account. Check boot, network, required peripherals and apps, backup access, and the active antivirus. Record the evidence, not just that a command ran.
+
+- [Network checks](https://github.com/Herbertofury/INTA/wiki/Job-network-dns)
+- [Printer checks](https://github.com/Herbertofury/INTA/wiki/Job-printer-repair)
+- <a href="https://support.microsoft.com/" title="Open support.microsoft.com official download or service page" aria-label="Open support.microsoft.com official download or service page" data-inta-brand="site-support-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Recovery options](https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows)
+
+<a id="step-closeout-clean"></a>
+
+### 07 · Remove job tools and temporary access
+
+- [ ] Use INTA Clean Handoff. Disconnect remote sessions and retire job-owned access, tools and files only. Keep the approved active antivirus, earlier apps, verified settings and repairs, and client-owned outputs. Recheck protection afterward.
+
+- [Remote support playbook](https://github.com/Herbertofury/INTA/wiki/Job-remote-support)
+
+<a id="step-closeout-billing"></a>
+
+### 08 · Record hours and draft the invoice
+
+- [ ] Confirm billable time, agreed rate and any excluded waiting time. Use the timer from a separate device for BIOS or reboot work, save the editable draft privately, and review the invoice rather than sending automatically.
+
+- [Kimai official page](https://www.kimai.org/)
+- [Self-hosted setup](https://www.kimai.org/en/download.html)
+- [LibreOffice official page](https://www.libreoffice.org/download/)
+- <a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Download Windows x64 · MSI](https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi)
+
+<a id="step-closeout-handoff"></a>
+
+### 09 · Hand back the computer and record what remains
+
+- [ ] Explain what changed, what passed, and anything deferred. Record versions, rollback, evidence, and who owns the next action in the private ticket. Do not record passwords or recovery keys here.
+
+- [Private handoff template](https://github.com/Herbertofury/INTA/wiki/Technician-Handoff)
 
 <a id="step-01"></a>
 
-### 01 · Retest the original job with the user
+<a id="01--retest-the-original-job-with-the-user"></a>
+
+### 10 · Retest the original job with the user
 
 - [ ] Have the user repeat the failing action with real, representative data. Compare the result with the intake baseline. Record unresolved symptoms honestly rather than hiding them behind a successful diagnostic command.
 
 <a id="step-02"></a>
 
-### 02 · Check adjacent essentials
+<a id="02--check-adjacent-essentials"></a>
+
+### 11 · Check adjacent essentials
 
 - [ ] Verify restart, network, email, printing, security health, backup state, and any feature touched by the repair. Confirm restored files open and that no temporary setting changed a normal workflow.
 
 <a id="step-03"></a>
 
-### 03 · Remove temporary access and artifacts
+<a id="03--remove-temporary-access-and-artifacts"></a>
+
+### 12 · Remove temporary access and artifacts
 
 - [ ] End support sessions, remove case-specific temporary agents if appropriate, and return diagnostic logging to the intended level. Keep required evidence in the private service record; remove credentials and sensitive captures from temporary work areas according to the agreed handling process.
 
 <a id="step-04"></a>
 
-### 04 · Explain the result in plain language
+<a id="04--explain-the-result-in-plain-language"></a>
+
+### 13 · Explain the result in plain language
 
 - [ ] Tell the user what caused the problem, what changed, and what they should notice. Distinguish confirmed causes from likely causes. Include any action they must take, such as signing in, storing a recovery key, or scheduling hardware replacement.
 
 <a id="step-05"></a>
 
-### 05 · Record rollback and follow-up
+<a id="05--record-rollback-and-follow-up"></a>
+
+### 14 · Record rollback and follow-up
 
 - [ ] Document changed versions/settings, recovery images or backups, tested tasks, remaining issues, and who owns them. Give the next technician the exact next action and the failed routes that should not be repeated.
 
 <a id="step-06"></a>
 
-### 06 · Complete the private handoff record
+<a id="06--complete-the-private-handoff-record"></a>
+
+### 15 · Complete the private handoff record
 
 - [ ] Use the intake/handoff template linked from this wiki. Keep customer names, serials, network details, credentials, and case evidence in the approved private system. The public wiki holds reusable methods only.
 
@@ -212,7 +295,7 @@ Choose the case that matches the evidence. Each case gives a first action, a sho
 
 **Start here:** Reproduce the exact task under the intended standard-user account.
 
-**[PowerShell](https://learn.microsoft.com/en-us/powershell/)** · [Official page](https://learn.microsoft.com/en-us/powershell/) · **[Download Windows x64 portable · ZIP](https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/PowerShell-7.7.0-win-x64.zip)**
+**<a href="https://learn.microsoft.com/en-us/powershell/" title="Open PowerShell official download or service page" aria-label="Open PowerShell official download or service page" data-inta-brand="powershell"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [PowerShell](https://learn.microsoft.com/en-us/powershell/)** · <a href="https://learn.microsoft.com/en-us/powershell/" title="Open PowerShell official download or service page" aria-label="Open PowerShell official download or service page" data-inta-brand="powershell"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Official page](https://learn.microsoft.com/en-us/powershell/) · **<a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Download Windows x64 portable · ZIP](https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/PowerShell-7.7.0-win-x64.zip)**
 
 1. Compare the intended path and file ownership/permissions with a working equivalent; use a read-only permissions view before changing ACLs.
 2. Correct only the identified ownership or access issue through the approved application/share/file owner.
@@ -222,7 +305,7 @@ Choose the case that matches the evidence. Each case gives a first action, a sho
 
 **If this does not resolve it:** Do not grant Everyone full control or make the user an administrator to hide a permission fault.
 
-**Official evidence:** [Source 1](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/icacls) · Reviewed 2026-11-26
+**Official evidence:** <a href="https://learn.microsoft.com/en-us/windows-server/" title="Open Windows Server official download or service page" aria-label="Open Windows Server official download or service page" data-inta-brand="app-windows-server"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Source 1](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/icacls) · Reviewed 2026-11-26
 
 [Back to specific fixes](#specific-fixes) · [Full procedure](#walkthrough)
 
@@ -242,7 +325,7 @@ Choose the case that matches the evidence. Each case gives a first action, a sho
 
 **If this does not resolve it:** If retrieval cannot be demonstrated, leave that recovery gap explicitly open rather than claiming the machine is fully recoverable.
 
-**Official evidence:** [Source 1](https://support.microsoft.com/en-us/windows/security/encryption/back-up-your-bitlocker-recovery-key) · [Source 2](https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key) · Reviewed 2026-11-26
+**Official evidence:** <a href="https://support.microsoft.com/" title="Open support.microsoft.com official download or service page" aria-label="Open support.microsoft.com official download or service page" data-inta-brand="site-support-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Source 1](https://support.microsoft.com/en-us/windows/security/encryption/back-up-your-bitlocker-recovery-key) · <a href="https://support.microsoft.com/" title="Open support.microsoft.com official download or service page" aria-label="Open support.microsoft.com official download or service page" data-inta-brand="site-support-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Source 2](https://support.microsoft.com/en-us/windows/security/encryption/find-your-bitlocker-recovery-key) · Reviewed 2026-11-26
 
 [Back to specific fixes](#specific-fixes) · [Full procedure](#walkthrough)
 
@@ -254,9 +337,9 @@ Choose the case that matches the evidence. Each case gives a first action, a sho
 
 **Start here:** Compare the current installation/access state with the agreed end state for this device.
 
-**[RustDesk](https://rustdesk.com/)** · [Official page](https://rustdesk.com/) · **[Download Windows x64 · EXE](https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.exe)**
+**<a href="https://rustdesk.com/" title="Open RustDesk official download or service page" aria-label="Open RustDesk official download or service page" data-inta-brand="rustdesk"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/fd23bf678593f02dcb15.png" alt="" width="18" height="18" valign="middle" /></a> [RustDesk](https://rustdesk.com/)** · <a href="https://rustdesk.com/" title="Open RustDesk official download or service page" aria-label="Open RustDesk official download or service page" data-inta-brand="rustdesk"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/fd23bf678593f02dcb15.png" alt="" width="18" height="18" valign="middle" /></a> [Official page](https://rustdesk.com/) · **<a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Download Windows x64 · EXE](https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.exe)**
 
-**[MeshCentral](https://meshcentral.com/)** · [Official page](https://meshcentral.com/) · **[Open server installation instructions](https://github.com/Ylianst/MeshCentral#installation)**
+**<a href="https://meshcentral.com/" title="Open MeshCentral official download or service page" aria-label="Open MeshCentral official download or service page" data-inta-brand="meshcentral"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4cbfe96e77bec6b7d7f4.png" alt="" width="18" height="18" valign="middle" /></a> [MeshCentral](https://meshcentral.com/)** · <a href="https://meshcentral.com/" title="Open MeshCentral official download or service page" aria-label="Open MeshCentral official download or service page" data-inta-brand="meshcentral"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4cbfe96e77bec6b7d7f4.png" alt="" width="18" height="18" valign="middle" /></a> [Official page](https://meshcentral.com/) · **<a href="https://meshcentral.com/" title="Open MeshCentral official download or service page" aria-label="Open MeshCentral official download or service page" data-inta-brand="meshcentral"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4cbfe96e77bec6b7d7f4.png" alt="" width="18" height="18" valign="middle" /></a> [Open server installation instructions](https://github.com/Ylianst/MeshCentral#installation)**
 
 1. End all case-only sessions and remove the temporary unattended credential or enrollment through that product’s supported controls.
 2. Uninstall a case-only client when appropriate; keep the organization’s approved persistent management agent intact.
@@ -266,7 +349,7 @@ Choose the case that matches the evidence. Each case gives a first action, a sho
 
 **If this does not resolve it:** If the temporary and managed deployments cannot be distinguished, involve the management owner before removing agents or services.
 
-**Official evidence:** [Source 1](https://support.microsoft.com/en-us/windows/apps/uninstall-or-remove-apps-and-programs-in-windows) · [Source 2](https://rustdesk.com/docs/en/client/) · [Source 3](https://github.com/Ylianst/MeshCentral) · Reviewed 2026-11-26
+**Official evidence:** <a href="https://support.microsoft.com/" title="Open support.microsoft.com official download or service page" aria-label="Open support.microsoft.com official download or service page" data-inta-brand="site-support-microsoft-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Source 1](https://support.microsoft.com/en-us/windows/apps/uninstall-or-remove-apps-and-programs-in-windows) · <a href="https://rustdesk.com/" title="Open rustdesk.com official download or service page" aria-label="Open rustdesk.com official download or service page" data-inta-brand="site-rustdesk-com"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/fd23bf678593f02dcb15.png" alt="" width="18" height="18" valign="middle" /></a> [Source 2](https://rustdesk.com/docs/en/client/) · <a href="https://meshcentral.com/" title="Open MeshCentral official download or service page" aria-label="Open MeshCentral official download or service page" data-inta-brand="meshcentral"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4cbfe96e77bec6b7d7f4.png" alt="" width="18" height="18" valign="middle" /></a> [Source 3](https://github.com/Ylianst/MeshCentral) · Reviewed 2026-11-26
 
 [Back to specific fixes](#specific-fixes) · [Full procedure](#walkthrough)
 
@@ -287,7 +370,7 @@ Choose the case that matches the evidence. Each case gives a first action, a sho
 
 ## Official sources
 
-- [Microsoft: recovery options in Windows](https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows)
+- <a href="https://www.microsoft.com/windows" title="Open Windows official download or service page" aria-label="Open Windows official download or service page" data-inta-brand="app-windows"><img src="https://raw.githubusercontent.com/Herbertofury/INTA/main/assets/brand-icons/4538691198fe0ea7526e.png" alt="" width="18" height="18" valign="middle" /></a> [Microsoft: recovery options in Windows](https://support.microsoft.com/en-us/windows/experience/backup-recovery/recovery-options-in-windows)
 
 Reviewed **2026-11-26**. Timing is a planning range. A successful command is evidence about that operation; acceptance belongs to the user’s original task.
 
